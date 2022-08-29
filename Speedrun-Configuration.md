@@ -6,7 +6,7 @@
   },
   "services" : {
     "LightSpeed" : {
-       "regions: {
+       "regions": {
          "us-east-1" : {
             "account" : "320877393516"
          }
