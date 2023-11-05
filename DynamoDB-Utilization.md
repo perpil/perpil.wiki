@@ -5,7 +5,6 @@ This tool requires [Speedrun](https://speedrun.cc) to be installed and enabled o
 
 ```
 #copy {ignoreErrors:true}
-~~~creds=Get Credentials {'default':false, type:'checkbox', suppress:true, label:'Check this if you\'ve configured <a href="https://github.com/No-Backspace-Crew/Speedrun/wiki/Creating-Speedrun-Roles">speedrun roles</a>'}~~~
 aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month').toISOString()} --end-time ${dayjs('-1 month').endOf('month').toISOString()} --metric-data-queries '[
         {
             "Id": "m1",
@@ -50,4 +49,5 @@ aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month')
             "ReturnData": true
         }
 ]' --query "MetricDataResults[0].Label" --output text
+~~~creds=Get Credentials {'default':false, type:'checkbox', suppress:true, label:'Check this if you\'ve configured <a href="https://github.com/No-Backspace-Crew/Speedrun/wiki/Creating-Speedrun-Roles">speedrun roles</a>'}~~~
 ```
