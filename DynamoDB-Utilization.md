@@ -1,5 +1,5 @@
 ```
-#copy
+#copy {ignoreErrors:true}
 ~~~creds=Get Credentials {'default':false, type:'checkbox', suppress:true}~~~
 aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month').toISOString()} --end-time ${dayjs('-1 month').endOf('month').toISOString()} --metric-data-queries '[
         {
@@ -41,7 +41,7 @@ aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month')
         {
             "Id": "avg",
             "Expression": "FILL(m1,0)/(FILL(m2,MAX(m2))*PERIOD(m2))*100",
-            "Label": "$\{AVG}",
+            "Label": "${AVG}",
             "ReturnData": true
         }
 ]' --query "MetricDataResults[0].Label" --output text
