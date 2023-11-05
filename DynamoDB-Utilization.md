@@ -17,7 +17,6 @@ aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month')
                 "Period": 300,
                 "Stat": "Sum"
             },
-            "Label": "${AVG}",
             "ReturnData": false
         },
         {
@@ -36,13 +35,12 @@ aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month')
                 "Period": 300,
                 "Stat": "Sum"
             },
-            "Label": "${AVG}",
             "ReturnData": false
         },
         {
             "Id": "avg",
             "Expression": "FILL(m1,0)/(FILL(m2,MAX(m2))*PERIOD(m2))*100",
-            "Label": "${AVG}",
+            "Label": "&dollar;{AVG}",
             "ReturnData": true
         }
 ]' --query "MetricDataResults[0].Label" --output text
