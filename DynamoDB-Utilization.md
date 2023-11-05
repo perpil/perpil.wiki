@@ -11,7 +11,7 @@ aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month')
                     "Dimensions": [
                         {
                             "Name": "TableName",
-                            "Value": "~~~ddbTableName=Dynamo Table Name~~~"
+                            "Value": "~~~ddbTableName=Dynamo Table Name {required:true}~~~"
                         }
                     ]
                 },
