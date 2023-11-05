@@ -1,6 +1,6 @@
 ```
 #copy {ignoreErrors:true}
-~~~creds=Get Credentials {'default':false, type:'checkbox', suppress:true, label:'Check this if you've configured <a href="https://github.com/No-Backspace-Crew/Speedrun/wiki/Creating-Speedrun-Roles">speedrun roles</a>'}~~~
+~~~creds=Get Credentials {'default':false, type:'checkbox', suppress:true, label:'Check this if you\'ve configured <a href="https://github.com/No-Backspace-Crew/Speedrun/wiki/Creating-Speedrun-Roles">speedrun roles</a>'}~~~
 aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month').toISOString()} --end-time ${dayjs('-1 month').endOf('month').toISOString()} --metric-data-queries '[
         {
             "Id": "m1",
