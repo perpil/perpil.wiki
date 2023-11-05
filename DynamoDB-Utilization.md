@@ -1,5 +1,5 @@
 ```
-#copy {ignoreErrors:true}
+#copy
 aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month').toISOString()} --end-time ${dayjs('-1 month').endOf('month').toISOString()} --metric-data-queries '[
         {
             "Id": "m1",
