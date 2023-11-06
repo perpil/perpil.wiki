@@ -38,7 +38,7 @@ aws cloudwatch get-metric-data --start-time ${dayjs.utc().subtract(1,'month').st
                     ]
                 },
                 "Period": 300,
-                "Stat": "Sum"
+                "Stat": "Maximum"
             },
             "ReturnData": false
         },
