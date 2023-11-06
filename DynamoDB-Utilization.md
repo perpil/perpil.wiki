@@ -5,7 +5,7 @@ This tool requires [Speedrun](https://speedrun.cc) to be installed and enabled o
 
 ```
 #copy {ignoreErrors:true}
-aws cloudwatch get-metric-data --start-time ${dayjs('-1 month').startOf('month').toISOString()} --end-time ${dayjs('-1 month').endOf('month').toISOString()} --metric-data-queries '[
+aws cloudwatch get-metric-data --start-time ${dayjs.utc().subtract(1,'month').startOf('month').toISOString()} --end-time ${dayjs.utc().subtract(1,'month').endOf('month').toISOString()} --metric-data-queries '[
         {
             "Id": "m1",
             "MetricStat": {
