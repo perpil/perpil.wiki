@@ -1,11 +1,11 @@
 ```
 #srConfig
 "services" : {
-   "Speedrun" {
+   "Speedrun" : {
      "account" : "012349587938",
      "role": "ReadOnly"
    },
-   "Speedrun.SpeedrunAdmin" {
+   "Speedrun.SpeedrunAdmin" : {
      "role" : "Administrator"
    }
 }
