@@ -4,7 +4,8 @@
   "services" : {
     "Speedrun" : {
       "account" : "012349587938",
-      "role": "ReadOnly"
+      "role": "ReadOnly",
+      "regions" : {"us-west-2"}
     },
     "Speedrun.SpeedrunAdmin" : {
       "role" : "Administrator"
