@@ -15,6 +15,6 @@
 
 ```
 #copy
-${role}
+${role} ${JSON5}
 ```
 
