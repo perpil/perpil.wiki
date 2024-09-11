@@ -11,3 +11,7 @@ aws cognito-idp admin-set-user-password --user-pool-id ~~~User Pool Id~~~ --user
 ```
 
 # Delete User
+```
+#copy
+aws cognito-idp admin-delete-user --user-pool-id ~~~User Pool Id~~~ --username ~~~Username~~~
+```
