@@ -21,7 +21,9 @@ Cognito offers a command that allows admins to set a users password, bypassing t
 
 ```
 #copy
-aws cognito-idp admin-set-user-password --user-pool-id ~~~User Pool Id~~~ --username ~~~Username~~~  --password ~~~Password {default:'${crypto.randomUUID()+"G1%"}'}~~~ --permanent
+aws cognito-idp admin-set-user-password --user-pool-id ~~~User Pool Id~~~ \
+--username ~~~Username~~~  \
+--password ~~~Password {default:'${crypto.randomUUID()+"G1%"}'}~~~ --permanent
 ```
 
 We first need to generate a password, to keep it simple I’m doing it by creating a new uuid and appending a capital letter, a number and a special character to satisfy the password policy set in my user pool. Now we can provide this to the `admin-set-user-password` command and make sure we pass in the `--permanent` flag, since by default it will set the password as temporary leaving us in the same spot as before.
