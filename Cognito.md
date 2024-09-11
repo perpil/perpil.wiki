@@ -1,3 +1,6 @@
+# Inspiration
+[Andreas Moreno Creating Cognito User Programatically ](https://www.andmore.dev/blog/create-cognito-user-programatically/)
+
 # Creating a user
 
 When you have CI/CD pipelines that run automated tests against your APIs you might need to dynamically create users in Amazon Cognito to run them. If that is the case you are in the right place. In this post we’ll be going over what you need to do to create a valid user in Cognito to be used by your automation.
