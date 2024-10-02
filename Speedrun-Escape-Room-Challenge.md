@@ -39,9 +39,9 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 # Challenge 3
 
 ```
-#CWLInsights
+#CWLInsights {'logGroups':'/aws/lambda/EscapeRoom'}
 // TODO prompt user for id
-filter strcontains(@message,'')
+filter strcontains(@message,'~~~Id~~~')
 ```
 
 # Challenge 4
