@@ -11,7 +11,7 @@ https://www.daerty.com/
 
 # Challenge 1
 ```
-#!lambda {functionName:''}
+#!lambda {functionName:'EscapeRoom'}
 // TODO build json body
 ```
 
