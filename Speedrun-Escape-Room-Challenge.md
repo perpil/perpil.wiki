@@ -1,13 +1,7 @@
 
 # Background
 
-A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or it will blow up.  You have 60 minutes to diffuse the bomb.  All you have is the website below and some broken speedrun blocks.
-
-# The Website
-```
-#link
-https://www.daerty.com/
-```
+A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or it will blow up.  You have 60 minutes to diffuse the bomb.  All you have is [this website](https://www.daerty.com) and some broken speedrun blocks.
 
 # Challenge 1
 ```
