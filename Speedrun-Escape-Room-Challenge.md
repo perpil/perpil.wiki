@@ -5,19 +5,30 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 
 # Challenge 1
 ```
-#!lambda {functionName:'EscapeRoom'}
+#!lambda {functionName:''}
 // TODO build json body
-{
-"date":"${dayjs().toISOString()}"
-}
 ```
+<details>
+
+<summary>Hints</summary>
+
+1. This is how you [run javascript](https://github.com/No-Backspace-Crew/Speedrun/wiki/Getting-Started#running-javascript)
+2. You have access to a [few javascript helpers and libraries](https://github.com/No-Backspace-Crew/Speedrun/wiki/Using-JavaScript#functions)
+
+</details>
 
 # Challenge 2
 ```
 #DDBItem {tableName:''}
 // TODO user prompt for partitionKey
 ```
+<details>
 
+<summary>Hints</summary>
+
+1. When you prompt for something you can [assign it to a variable](https://github.com/No-Backspace-Crew/Speedrun/wiki/Prompts#assigning-a-prompt-to-a-variable).
+
+</details>
 # Challenge 3
 ```
 #CWLInsights
@@ -31,6 +42,14 @@ filter strcontains(@message,'')
 // TODO Use aws s3 cp to get the file
 ```
 
+# Challenge 5
+<details>
+
+<summary>Hints</summary>
+
+1. You can create a one-click federation link [like this](https://github.com/No-Backspace-Crew/Speedrun/wiki/Federation-Links#automatically-building-the-link)
+
+</details>
 ```
 #srConfig
 {
