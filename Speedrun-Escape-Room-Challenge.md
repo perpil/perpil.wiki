@@ -1,4 +1,7 @@
 
+````
+#NewGitHubWiki {org:'${user}',repo:'${user}',title:'Speedrun Escape Room Challenge', stripComments:false, prompts:false}
+
 ![Fake Keanu and Sandra](https://daerty.com/assets/speedrun.png)
 
 # Background
@@ -7,11 +10,8 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 
 # Challenge 1
 ```
-#!lambda {functionName:'EscapeRoom'}
+#!lambda {functionName:'FIXME'}
 // TODO build json body
-{
-  "date":"${dayjs().toISOString()}"
-}
 ```
 <details>
 
@@ -24,9 +24,8 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 
 # Challenge 2
 ```
-#DDBItem {tableName:'EscapeRoom'}
+#DDBItem {tableName:'FIXME'}
 // TODO user prompt for partitionKey
-~~~partitionKey=Partition Key~~~
 ```
 <details>
 
@@ -39,16 +38,15 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 # Challenge 3
 
 ```
-#CWLInsights {'logGroups':'/aws/lambda/EscapeRoom'}
+#CWLInsights {logGroups:'FIXME'}
 // TODO prompt user for id
-filter strcontains(@message,'~~~Id~~~')
+filter strcontains(@message,'')
 ```
 
 # Challenge 4
 ```
-#copy.withCreds {role:'speedrun-escape-cli'}
+#copy.withCreds {role:'FIXME'}
 // TODO Use aws s3 cp to get the file
-aws s3 cp s3://escape-room-361769586799-us-west-2/dee2ab58-4db4-45ca-8dcf-2c7beb93b79d.txt .
 ```
 
 <details>
@@ -71,7 +69,7 @@ aws s3 cp s3://escape-room-361769586799-us-west-2/dee2ab58-4db4-45ca-8dcf-2c7beb
 ```
 #srConfig
 {
-  role: 'speedrun-escape-participant',
+  role: '${user=="deeheber"?"speedrun-escape":"speedrun-escape-participant"}',
   services: {
      EscapeRoom: {
         regions: {
@@ -81,3 +79,4 @@ aws s3 cp s3://escape-room-361769586799-us-west-2/dee2ab58-4db4-45ca-8dcf-2c7beb
   }
 }
 ```
+````
