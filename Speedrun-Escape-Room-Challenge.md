@@ -29,7 +29,9 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 1. When you prompt for something you can [assign it to a variable](https://github.com/No-Backspace-Crew/Speedrun/wiki/Prompts#assigning-a-prompt-to-a-variable).
 
 </details>
+
 # Challenge 3
+
 ```
 #CWLInsights
 // TODO prompt user for id
