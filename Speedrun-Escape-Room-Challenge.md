@@ -1,7 +1,4 @@
 
-````
-#NewGitHubWiki {org:'${user}',repo:'${user}',title:'Speedrun Escape Room Challenge', stripComments:false, prompts:false}
-
 ![Fake Keanu and Sandra](https://daerty.com/assets/speedrun.png)
 
 # Background
@@ -79,4 +76,3 @@ filter strcontains(@message,'')
   }
 }
 ```
-````
