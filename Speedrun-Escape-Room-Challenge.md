@@ -13,6 +13,9 @@ https://www.daerty.com/
 ```
 #!lambda {functionName:'EscapeRoom'}
 // TODO build json body
+{
+"date":"${dayjs().toISOString()}"
+}
 ```
 
 # Challenge 2
