@@ -46,8 +46,9 @@ filter strcontains(@message,'~~~Id~~~')
 
 # Challenge 4
 ```
-#copy.withCreds
+#copy.withCreds {role:'speedrun-escape-cli'}
 // TODO Use aws s3 cp to get the file
+aws s3 cp s3://escape-room-361769586799-us-west-2/dee2ab58-4db4-45ca-8dcf-2c7beb93b79d.txt .
 ```
 
 <details>
