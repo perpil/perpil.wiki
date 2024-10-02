@@ -9,6 +9,9 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 ```
 #!lambda {functionName:'EscapeRoom'}
 // TODO build json body
+{
+  "date":"${dayjs().toISOString()}"
+}
 ```
 <details>
 
