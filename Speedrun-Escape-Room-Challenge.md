@@ -50,6 +50,7 @@ filter strcontains(@message,'')
 1. You can create a one-click federation link [like this](https://github.com/No-Backspace-Crew/Speedrun/wiki/Federation-Links#automatically-building-the-link)
 
 </details>
+
 ```
 #srConfig
 {
