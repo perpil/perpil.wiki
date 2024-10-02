@@ -1,7 +1,5 @@
-
-<center>
 ![Fake Keanu and Sandra](https://daerty.com/assets/speedrun.png)
-</center>
+
 # Background
 
 A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or it will blow up.  You have 60 minutes to diffuse the bomb.  All you have is [this website](https://www.daerty.com) and some broken speedrun blocks.
