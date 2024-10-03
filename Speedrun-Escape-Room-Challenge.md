@@ -7,8 +7,8 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 
 # Challenge 1
 ```
-#!lambda {functionName:'FIXME'}
-// TODO build json body
+#!lambda {functionName:'EscapeRoom'}
+{"date":"${dayjs()}"}
 ```
 <details>
 
