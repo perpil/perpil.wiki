@@ -42,8 +42,9 @@ filter strcontains(@message,'~~~Id~~~')
 
 # Challenge 4
 ```
-#copy.withCreds {role:'FIXME'}
+#copy.withCreds {role:'speedrun-escape-cli'}
 // TODO Use aws s3 cp to get the file
+aws s3 cp ~~~file~~~ .
 ```
 
 <details>
