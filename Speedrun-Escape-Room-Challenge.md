@@ -22,7 +22,7 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 # Challenge 2
 ```
 #DDBItem {tableName:'EscapeRoom'}
-// TODO user prompt for partitionKey
+~~~partitionKey=Partition Key~~~
 ```
 <details>
 
