@@ -67,7 +67,7 @@ aws s3 cp ~~~file~~~ .
 ```
 #srConfig
 {
-  role: 'speedrun-escape-participant',
+  role: 'speedrun-escape',
   services: {
      EscapeRoom: {
         regions: {
