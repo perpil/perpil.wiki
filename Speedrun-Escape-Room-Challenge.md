@@ -7,8 +7,8 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 
 # Challenge 1
 ```
-#!lambda {functionName:'FIXME'}
-// TODO build json body
+#!lambda {functionName:'EscapeRoom'}
+{"date":"${dayjs().toISOString()}"}
 ```
 <details>
 
@@ -21,7 +21,7 @@ A terrorist has wired a bomb to your bus.  You can't slow down below 50 mph or i
 
 # Challenge 2
 ```
-#DDBItem {tableName:'FIXME'}
+#DDBItem {tableName:'EscapeRoom'}
 // TODO user prompt for partitionKey
 ```
 <details>
